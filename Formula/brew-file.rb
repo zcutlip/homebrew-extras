@@ -3,9 +3,9 @@ class BrewFile < Formula
   homepage "https://github.com/rcmdnk/homebrew-file/"
   # Temporary: 10.2.2 with the fix from PR #411 applied, pinned until the PR
   # is merged. https://github.com/rcmdnk/homebrew-file/pull/411
-  url "https://github.com/rcmdnk/homebrew-file/archive/4e7ed92f68da6d06a76399fd64e2013dba03f073.tar.gz"
+  url "https://github.com/rcmdnk/homebrew-file/archive/refs/tags/v4.4.1.tar.gz"
   version "10.2.2"
-  sha256 "0a77763248937208f1c6b5a9908e2c84cd72c1f8fd1cbec01cb5dac578261116"
+  sha256 "4eff76aa8abff0cd2843e200beb68a27beace5f3c0d11ddb57616aeab625b9e2"
   license "MIT"
 
   option "without-completions", "Disable bash/zsh completions"
