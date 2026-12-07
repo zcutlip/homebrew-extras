@@ -12,9 +12,9 @@ class BrewFile < Formula
 
   def install
     bin.install "bin/brew-file"
-    rm_f etc/"brew-wrap.default"
-    rm_f etc/"brew-wrap"
-    rm_f etc/"brew-wrap.fish"
+    rm etc/"brew-wrap.default", force: true
+    rm etc/"brew-wrap", force: true
+    rm etc/"brew-wrap.fish", force: true
     (prefix/"etc").install "etc/brew-wrap"
     (prefix/"etc").install "etc/brew-wrap.fish"
     if build.with? "completions"

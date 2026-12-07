@@ -13,5 +13,7 @@ cask "zcutlip-redpill" do
     regex(%r{href=.*?/lpar/RedPill/releases/tag/v(\d+(?:\.\d+)+)}i)
   end
 
+  depends_on :macos
+
   screen_saver "RedPill.saver"
 end
