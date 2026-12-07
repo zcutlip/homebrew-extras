@@ -14,6 +14,23 @@ Or `brew tap zcutlip/extras` and then `brew install <formula>`.
 
 ----
 
+### `brew-file`
+
+_Description_
+
+Brewfile manager for Homebrew, pinned to the fix from [PR #411](https://github.com/rcmdnk/homebrew-file/pull/411) while it is unmerged.
+
+_Install_
+
+`brew install zcutlip/extras/brew-file`
+
+_Notes_
+
+- Replaces the formula from the `rcmdnk/file` tap; uninstall `brew-file` first if it is already installed.
+- Remove this formula once the PR is merged and a release includes it.
+
+----
+
 ### `zcutlip-dockutil`
 
 _Description_
