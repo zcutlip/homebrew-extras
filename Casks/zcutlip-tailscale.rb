@@ -13,7 +13,7 @@ cask "zcutlip-tailscale" do
   end
 
   auto_updates true
-  conflicts_with formula: "tailscale", cask: "tailscale"
+  conflicts_with cask: "tailscale"
   depends_on :macos
 
   app "Tailscale.app"
